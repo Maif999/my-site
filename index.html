@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+ <head>
+  <meta charset= "UTF-8">
+  <title> Portifolio </title> 
+ </head>
+<style>
+body { 
+     text-align: center; /* Centraliza tudo que está em texto (h1, h2) */ 
+     font-family: Arial, sans-serif; 
+     }
+
+    h3 {
+     text-align: left; /* left os texto (h3) */
+     font-size: 30px;
+     font-family: Arial, sans-serif;
+     }
+
+    p { 
+      text-align: left; /* left os texto (p) */
+      font-family: Arial, sans-serif;
+      }
+
+    /* Primeira imagem: centralizada */
+    .img-center {
+      display: block;      /* Faz a imagem ser um bloco */
+      margin: 0 auto;      /* Centraliza horizontalmente */
+      max-width: 200px;    
+    }
+
+    /* Segunda imagem: à esquerda */
+    .img-left {
+      float: left;         /* Encosta a imagem à esquerda */
+      margin-right: 20px;  /* Espaço entre a imagem e o texto */
+      max-width: 600px;    
+    }
+
+    h2 {
+      word-spacing: 30px; /* Espaçamento maior entre as palavras */
+    }
+
+    /* Formulário alinhado à esquerda */
+    form {
+      text-align: left;    /* Conteúdo do form alinhado à esquerda */
+      max-width: 400px;    /* Define largura máxima do form */
+    }
+
+    label, textarea, button {
+      display: block;      /* Cada elemento em uma linha */
+      margin-bottom: 10px; /* Espaçamento entre eles */
+    }
+
+    textarea {
+      width: 100%;         /* Ocupar toda a largura do form */
+      height: 100px;       /* Altura do campo de texto */
+    }
+
+    button {
+      padding: 8px 15px;
+      cursor: pointer;
+    }
+</style>
+
+<body>
+
+<div class="header">
+ <img src="C:\Users\MAIARA\Documents\Trabalho Front End\Foto Maiara.PNG" alt="Foto"><br>
+ <h1> Maiara Fraga</h1><br>
+ <h2> Sobre Projetos Contato</h2>
+</div>
+
+ <h3> Sobre</h3>
+ <p> Olá, meu nome é Maiara Sou formada em Design pela Universidade Estácio de Sá,</p> 
+ <p> com formação técnica em Comunicação Visual.Atuei como designer em empresas como</p> 
+ <p> AL AnúnciosInteligentes, Arrebente no Digital e Copa Comunicação, acumulando experiência</p> 
+ <p> em social media, identidade visual,criação de artes para redes sociais, páginas de venda e</p> 
+ <p> campanhas publicitárias. Também trabalhei como freelancer para marcas como Coopnorte, 
+ <p> Thecnow Soluções e Sabor e a lanchonete Carinho.Tenho conhecimentos em design gráfico, 
+ <p> ilustração, marketing digital e comunicação visual, com foco em soluções criativas, 
+ <p> acessíveis e estratégicas.</p><br>
+
+ <h3> Projetos</h3>
+<img Src="C:\Users\MAIARA\Documents\Trabalho Front End\Projetos P.PNG" alt="Projetos"><br><br>
+
+ <h3> Contato</h3>
+<p> Tel: (21) 99400-8803</p>
+<p> E-mail: maiarapor25@gmail.com</p>
+ 
+ <form action ="/enviar" method="post">
+    <label for="mensagem"> Mensagem: </label>
+    <textarea id="mensagem"></textarea>
+    <button type="submit">Enviar</button>
+
+
